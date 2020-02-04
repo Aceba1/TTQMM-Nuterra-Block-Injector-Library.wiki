@@ -1,0 +1,1 @@
+Blocks can be loaded dynamically from the file system, using `.json`, `.png` and `.obj`. These files will be located in the `Custom Blocks` folder (created after running with this mod once), located in the game's install directory.

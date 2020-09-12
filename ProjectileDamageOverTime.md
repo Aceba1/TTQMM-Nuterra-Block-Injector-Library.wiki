@@ -53,6 +53,7 @@ It can also be used in place of `DamageTouch`, or with conjunction of.
 
 Offsets the overlap check's center, relative to the projectile.
 
+<br>
 
 ### *Damage Multipliers:*
 Reference:

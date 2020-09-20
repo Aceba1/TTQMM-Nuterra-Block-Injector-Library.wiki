@@ -103,7 +103,7 @@ Blocks that have fallen. Can be given a 0 or negative multiplier to create salva
   "SceneryMultiplier": 0, // Rocks, trees, and gems. WARNING: stuck projectiles may be buggy, healing may break game
   "DetachedMultiplier": -1.0 // Blocks that have fallen, can be given mercy for salvaging projectiles
 }
+```
 
 ## Notes:
 *Where the heck can I find a Github Wiki API formatter*
-```
